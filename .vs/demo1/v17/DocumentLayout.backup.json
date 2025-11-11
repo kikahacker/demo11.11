@@ -1,0 +1,168 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\windows\\order.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\windows\\order.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\windows\\order.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\windows\\order.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\context\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\context\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\models\\productsmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\models\\productsmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\windows\\adminpanel.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\windows\\adminpanel.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|c:\\users\\demo\\desktop\\timofeev\\demo2\\demo1\\windows\\adminpanel.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2EC982B3-AE72-4325-963E-61BF24FC41E5}|demo1\\demo1.csproj|solutionrelative:demo1\\windows\\adminpanel.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Productsmaterial.cs",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Models\\Productsmaterial.cs",
+              "RelativeDocumentMoniker": "demo1\\Models\\Productsmaterial.cs",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Models\\Productsmaterial.cs",
+              "RelativeToolTip": "demo1\\Models\\Productsmaterial.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:51:32.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminPanel.axaml",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\AdminPanel.axaml",
+              "RelativeDocumentMoniker": "demo1\\Windows\\AdminPanel.axaml",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\AdminPanel.axaml",
+              "RelativeToolTip": "demo1\\Windows\\AdminPanel.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T09:11:10.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminPanel.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\AdminPanel.axaml.cs",
+              "RelativeDocumentMoniker": "demo1\\Windows\\AdminPanel.axaml.cs",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\AdminPanel.axaml.cs",
+              "RelativeToolTip": "demo1\\Windows\\AdminPanel.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:11:10.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.axaml",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\Order.axaml",
+              "RelativeDocumentMoniker": "demo1\\Windows\\Order.axaml",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\Order.axaml",
+              "RelativeToolTip": "demo1\\Windows\\Order.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T09:08:45.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Order.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\Order.axaml.cs",
+              "RelativeDocumentMoniker": "demo1\\Windows\\Order.axaml.cs",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Windows\\Order.axaml.cs",
+              "RelativeToolTip": "demo1\\Windows\\Order.axaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:08:45.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Models\\User.cs",
+              "RelativeDocumentMoniker": "demo1\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Models\\User.cs",
+              "RelativeToolTip": "demo1\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:00:51.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Context\\Class1.cs",
+              "RelativeDocumentMoniker": "demo1\\Context\\Class1.cs",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\Context\\Class1.cs",
+              "RelativeToolTip": "demo1\\Context\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:57:32.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "demo1\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\MainWindow.axaml",
+              "RelativeToolTip": "demo1\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-11T07:03:38.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo1\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\demo\\Desktop\\Timofeev\\demo2\\demo1\\MainWindow.axaml.cs",
+              "RelativeToolTip": "demo1\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAxwDYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T07:03:34.951Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
